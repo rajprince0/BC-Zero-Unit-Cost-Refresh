@@ -1,0 +1,15 @@
+{
+    "id": "379f99e0-4758-502c-8549-3e3dfb459ccd",
+    "name": "BCR Zero Unit Cost Refresh",
+    "publisher": "Business Central with Raj",
+    "version": "1.0.0.0",
+    "platform": "1.0.0.0",
+    "application": "26.0.0.0",
+    "runtime": "15.0",
+    "idRanges": [
+        {
+            "from": 60000,
+            "to": 80999
+        }
+    ]
+}
